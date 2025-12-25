@@ -5,7 +5,7 @@ import random
 root = tk.Tk()
 root.withdraw()  # 隐藏
 
-
+print('holi')
 def window():
     global popup
     popup = tk.Toplevel(root)
